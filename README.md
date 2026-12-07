@@ -18,7 +18,7 @@ com dados do cliente, do pedido, da logística e do atendimento. Alvo: `nps_scor
 ## Metodologia
 1. Entendimento do negócio e definição da target (`reports/`).
 2. Análise exploratória com foco em negócio (`notebooks/01_eda.ipynb`).
-3. (Opcional) Modelo preditivo de regressão/classificação (`notebooks/02_modelo.ipynb`).
+3. Modelo preditivo: regressão linear (prever a nota) e regressão logística (prever risco crítico, nota < 4), sem as variáveis com vazamento de dados (`notebooks/02_modelo.ipynb`, resumo em `reports/03_modelo_preditivo.md`).
 4. Storytelling gerencial (slides) e vídeo executivo.
 
 ## Estrutura
@@ -35,5 +35,6 @@ reports/         gráficos e textos de apoio
 ```bash
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-jupyter notebook notebooks/01_eda.ipynb              # execute na raiz do projeto
+jupyter notebook notebooks/01_eda.ipynb              # EDA (execute na raiz do projeto)
+jupyter notebook notebooks/02_modelo.ipynb           # modelo preditivo (gera models/ e reports/metricas_modelo.json)
 ```

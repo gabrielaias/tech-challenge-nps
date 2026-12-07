@@ -1,0 +1,50 @@
+{
+  "regressao_teste_B": {
+    "R² (validação)": 0.55,
+    "R² (teste)": 0.561,
+    "MAE (teste)": 1.343,
+    "RMSE (teste)": 1.691
+  },
+  "classificacao_teste_B": {
+    "ROC-AUC (validação)": 0.85,
+    "ROC-AUC (teste)": 0.87,
+    "Acurácia": 0.781,
+    "Precisão": 0.72,
+    "Recall": 0.812,
+    "F1": 0.763
+  },
+  "cenarios": {
+    "A - na entrega": {
+      "R² (nota)": 0.353,
+      "MAE (pontos)": 1.676,
+      "ROC-AUC (risco crítico)": 0.786,
+      "Precisão": 0.689,
+      "Recall": 0.717
+    },
+    "B - completo": {
+      "R² (nota)": 0.561,
+      "MAE (pontos)": 1.343,
+      "ROC-AUC (risco crítico)": 0.87,
+      "Precisão": 0.72,
+      "Recall": 0.812
+    }
+  },
+  "ganho_priorizacao": {
+    "0.1": {
+      "% dos críticos alcançados": 0.213,
+      "% de acerto no topo da lista": 0.935
+    },
+    "0.2": {
+      "% dos críticos alcançados": 0.412,
+      "% de acerto no topo da lista": 0.896
+    },
+    "0.3": {
+      "% dos críticos alcançados": 0.577,
+      "% de acerto no topo da lista": 0.84
+    },
+    "0.5": {
+      "% dos críticos alcançados": 0.82,
+      "% de acerto no topo da lista": 0.715
+    }
+  }
+}
