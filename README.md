@@ -1,0 +1,39 @@
+# Tech Challenge Fase 1 – NPS Preditivo
+
+> Tech Challenge Fase 1 da pós-graduação: análise e previsão de NPS em e-commerce (EDA + modelo preditivo).
+
+## Objetivo do projeto
+Entender quais fatores operacionais (entrega, atendimento, pedido) influenciam a satisfação
+do cliente em um e-commerce e como antecipar o NPS **antes** da aplicação da pesquisa.
+
+## Descrição da base de dados
+`data/raw/desafio_nps_fase_1.csv`: 2.500 pedidos (1 linha por cliente/pedido) e 19 colunas
+com dados do cliente, do pedido, da logística e do atendimento. Alvo: `nps_score`
+(nota de 0 a 10, coletada após a compra). Dicionário completo no enunciado do desafio.
+
+**Observação sobre a nota:** apesar de o enunciado descrever a escala de 0 a 10, na base o `nps_score` é contínuo (valores com decimais, como 4,3 ou 7,8). Para a análise, foram usadas as faixas clássicas de NPS: 0–6 detrator, 7–8 neutro e 9–10 promotor.
+
+**Variáveis fora do modelo (risco de vazamento):** `repeat_purchase_30d` e `csat_internal_score` são medidas depois ou junto com a experiência, por isso não devem ser usadas para prever o NPS antes da pesquisa.
+
+## Metodologia
+1. Entendimento do negócio e definição da target (`reports/`).
+2. Análise exploratória com foco em negócio (`notebooks/01_eda.ipynb`).
+3. (Opcional) Modelo preditivo de regressão/classificação (`notebooks/02_modelo.ipynb`).
+4. Storytelling gerencial (slides) e vídeo executivo.
+
+## Estrutura
+```
+data/raw/        base original
+data/processed/  base tratada
+notebooks/       análises (EDA e modelo)
+src/             funções reutilizáveis
+models/          modelos treinados
+reports/         gráficos e textos de apoio
+```
+
+## Como reproduzir
+```bash
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter notebook notebooks/01_eda.ipynb              # execute na raiz do projeto
+```
