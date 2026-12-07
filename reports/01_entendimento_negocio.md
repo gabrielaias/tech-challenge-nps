@@ -24,8 +24,8 @@ O problema, portanto, tem duas partes:
 2. **Antecipar** a satisfação antes da pesquisa, para agir de forma preventiva (ex.: contatar proativamente
    um cliente cujo pedido tem alta chance de gerar uma nota ruim).
 
-Os dados mostram que a urgência é real: na base analisada, **74% dos clientes são detratores**, apenas 8% são
-promotores e o NPS agregado é de **-66**.
+Os dados mostram que a urgência é real: na base analisada, **84% dos clientes são detratores**, apenas 4% são
+promotores e o NPS agregado é de **-80**.
 
 ### 1.2 Por que o NPS é importante para um e-commerce?
 
@@ -99,8 +99,8 @@ atendimento, taxa de cancelamento e avaliações em marketplaces e redes sociais
 - Permite dois tipos de modelagem: **regressão** (prever a nota) e **classificação** (prever a faixa:
   detrator, neutro ou promotor).
 
-Faixas usadas: **0–6 detrator**, **7–8 neutro**, **9–10 promotor**. A nota na base é contínua (ex.: 4,3), e
-as faixas clássicas foram aplicadas sobre ela.
+Faixas usadas: **detrator** (nota abaixo de 7), **neutro** (de 7 até abaixo de 9) e **promotor** (9 ou mais),
+que são as faixas clássicas 0–6, 7–8 e 9–10 aplicadas à nota contínua (ex.: 4,3).
 
 ### 3.3 Em que momento da jornada essa informação é coletada?
 **Depois** do encerramento da jornada de compra, ou seja, após a entrega e as eventuais interações com o
@@ -120,7 +120,7 @@ Sim. Os principais riscos são:
    resolverá tudo. A base é observacional.
 4. **Pontos de corte arbitrários.** A divisão em detrator, neutro e promotor é uma convenção. Uma nota 6,0 e
    uma nota 6,1 são tratadas de forma diferente, mas o cliente praticamente não percebe diferença.
-5. **Classes desbalanceadas.** Com 74% de detratores, um modelo que "chutasse sempre detrator" teria 74% de
+5. **Classes desbalanceadas.** Com 84% de detratores, um modelo que "chutasse sempre detrator" teria 84% de
    acerto sem aprender nada. A avaliação não pode olhar só para a acurácia.
 6. **Uso individual.** O NPS de um único pedido é ruidoso. Ele é mais confiável para entender grupos e
    tendências do que para julgar um cliente isolado.

@@ -11,7 +11,7 @@ do cliente em um e-commerce e como antecipar o NPS **antes** da aplicação da p
 com dados do cliente, do pedido, da logística e do atendimento. Alvo: `nps_score`
 (nota de 0 a 10, coletada após a compra). Dicionário completo no enunciado do desafio.
 
-**Observação sobre a nota:** apesar de o enunciado descrever a escala de 0 a 10, na base o `nps_score` é contínuo (valores com decimais, como 4,3 ou 7,8). Para a análise, foram usadas as faixas clássicas de NPS: 0–6 detrator, 7–8 neutro e 9–10 promotor.
+**Observação sobre a nota:** apesar de o enunciado descrever a escala de 0 a 10, na base o `nps_score` é contínuo (valores com decimais, como 4,3 ou 7,8). Para a análise, as faixas clássicas de NPS foram aplicadas à nota contínua: detrator (nota < 7), neutro (7 a < 9) e promotor (≥ 9).
 
 **Variáveis fora do modelo (risco de vazamento):** `repeat_purchase_30d` e `csat_internal_score` são medidas depois ou junto com a experiência, por isso não devem ser usadas para prever o NPS antes da pesquisa.
 
