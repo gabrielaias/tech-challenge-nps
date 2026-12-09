@@ -19,7 +19,7 @@ com dados do cliente, do pedido, da logística e do atendimento. Alvo: `nps_scor
 1. Entendimento do negócio e definição da target (`reports/`).
 2. Análise exploratória com foco em negócio (`notebooks/01_eda.ipynb`).
 3. Modelo preditivo: regressão linear (prever a nota) e regressão logística (prever risco crítico, nota < 4), sem as variáveis com vazamento de dados (`notebooks/02_modelo.ipynb`, resumo em `reports/03_modelo_preditivo.md`).
-4. Storytelling gerencial (slides) e vídeo executivo.
+4. Storytelling gerencial (slides em `reports/04_slides_storytelling.pdf`) e vídeo executivo.
 
 ## Estrutura
 ```
@@ -38,3 +38,12 @@ pip install -r requirements.txt
 jupyter notebook notebooks/01_eda.ipynb              # EDA (execute na raiz do projeto)
 jupyter notebook notebooks/02_modelo.ipynb           # modelo preditivo (gera models/ e reports/metricas_modelo.json)
 ```
+## Entregáveis
+
+| Entregável | Onde encontrar |
+|---|---|
+| Repositório | Este repositório |
+| Slides de storytelling | [reports/04_slides_storytelling.pdf](reports/04_slides_storytelling.pdf) |
+| Vídeo executivo (até 5 min) | _link será adicionado após a gravação_ |
+
+Autor: Gabriel Mafra
